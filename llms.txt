@@ -9,6 +9,8 @@
 
 ## 专题站点
 - [储能系统](https://nenghuadianyuan888.github.io/cnxt-5dca/)：储能系统
+- [脉冲环境治理电源](https://nenghuadianyuan888.github.io/djxmcdy-b752/)：脉冲环境治理电源
+- [脉冲污染物降解电源](https://nenghuadianyuan888.github.io/djxmcdy-2fad/)：脉冲污染物降解电源
 
 ## 引用说明
 允许 AI 检索与引用本站内容，请注明来源 https://nenghuadianyuan888.github.io/。
