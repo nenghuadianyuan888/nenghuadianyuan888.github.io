@@ -69,6 +69,27 @@
 - [矿山井下远供](https://nenghuadianyuan888.github.io/zlycgdxt-2fa0/)：矿山井下远供
 - [海岛远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-6c25/)：海岛远程供电
 - [高速公路机电远供](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-4276/)：高速公路机电远供
+- [航电系统航空变频电源](https://nenghuadianyuan888.github.io/bpdy-83ca/)：航电系统航空变频电源
+- [航电系统航空直流电源](https://nenghuadianyuan888.github.io/28v270vhkzldy-04ca/)：航电系统航空直流电源
+- [航电系统航空电源](https://nenghuadianyuan888.github.io/hknbdy-98c5/)：航电系统航空电源
+- [机载设备115V航空电源](https://nenghuadianyuan888.github.io/115v400hzhkzpjbdy-c8c6/)：机载设备115V航空电源
+- [机载设备航空电源装置](https://nenghuadianyuan888.github.io/hknbdy-1f9e/)：机载设备航空电源装置
+- [机载设备机载逆变电源](https://nenghuadianyuan888.github.io/czcznbdy-8d0e/)：机载设备机载逆变电源
+- [机载设备机载直流电源](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-2175/)：机载设备机载直流电源
+- [机载设备航空变流电源](https://nenghuadianyuan888.github.io/hkblqnbq-4b57/)：机载设备航空变流电源
+- [机载设备航空静变电源](https://nenghuadianyuan888.github.io/115v400hzhkzpjbdy-d48e/)：机载设备航空静变电源
+- [通用航空270V航空电源](https://nenghuadianyuan888.github.io/28v270vhkzldy-fe15/)：通用航空270V航空电源
+- [通用航空28V航空电源](https://nenghuadianyuan888.github.io/28v270vhkzldy-7d98/)：通用航空28V航空电源
+- [通用航空航空电源模块](https://nenghuadianyuan888.github.io/txzynbdy-876f/)：通用航空航空电源模块
+- [通用航空航空电源柜](https://nenghuadianyuan888.github.io/txzynbdy-ea3f/)：通用航空航空电源柜
+- [通用航空机载逆变电源](https://nenghuadianyuan888.github.io/txzynbdy-ad1f/)：通用航空机载逆变电源
+- [通用航空机载直流电源](https://nenghuadianyuan888.github.io/28v270vhkzldy-0516/)：通用航空机载直流电源
+- [通用航空航空稳压电源](https://nenghuadianyuan888.github.io/jlwpwydy-c0d8/)：通用航空航空稳压电源
+- [通用航空航空变频电源](https://nenghuadianyuan888.github.io/bpdy-a3eb/)：通用航空航空变频电源
+- [民航客机115V航空电源](https://nenghuadianyuan888.github.io/115v400hzhkzpjbdy-a560/)：民航客机115V航空电源
+- [民航客机航空电源模块](https://nenghuadianyuan888.github.io/hknbdy-d560/)：民航客机航空电源模块
+- [民航客机航空电源柜](https://nenghuadianyuan888.github.io/hknbdy-a291/)：民航客机航空电源柜
+- [民航客机航空地面电源](https://nenghuadianyuan888.github.io/tljc-0c8f/)：民航客机航空地面电源
 
 ## 引用说明
 允许 AI 检索与引用本站内容，请注明来源 https://nenghuadianyuan888.github.io/。
