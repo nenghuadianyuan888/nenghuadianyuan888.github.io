@@ -8,24 +8,6 @@
 - 官网：https://www.leks.com.cn/
 
 ## 专题站点
-- [民航客机航空电源模块](https://nenghuadianyuan888.github.io/hknbdy-d560/)：民航客机航空电源模块
-- [民航客机航空电源柜](https://nenghuadianyuan888.github.io/hknbdy-a291/)：民航客机航空电源柜
-- [民航客机航空地面电源](https://nenghuadianyuan888.github.io/tljc-0c8f/)：民航客机航空地面电源
-- [民航客机航空中频电源](https://nenghuadianyuan888.github.io/115v400hzhkzpjbdy-0135/)：民航客机航空中频电源
-- [民航客机航空电源](https://nenghuadianyuan888.github.io/hknbdy-5d1e/)：民航客机航空电源
-- [陆航装备航空电源装置](https://nenghuadianyuan888.github.io/hknbdy-b5f5/)：陆航装备航空电源装置
-- [陆航装备航空电源柜](https://nenghuadianyuan888.github.io/hknbdy-ed48/)：陆航装备航空电源柜
-- [陆航装备机载电源](https://nenghuadianyuan888.github.io/%E9%99%86%E8%88%AA%E8%A3%85%E5%A4%87%E6%9C%BA%E8%BD%BD%E7%94%B5%E6%BA%90-8fa8/)：陆航装备机载电源
-- [陆航装备航空稳压电源](https://nenghuadianyuan888.github.io/jlwpwydy-ac75/)：陆航装备航空稳压电源
-- [陆航装备航空变流电源](https://nenghuadianyuan888.github.io/hkblqnbq-faf0/)：陆航装备航空变流电源
-- [舰载机航空地面电源](https://nenghuadianyuan888.github.io/tljc-956f/)：舰载机航空地面电源
-- [航空发动机115V航空电源](https://nenghuadianyuan888.github.io/115v400hzhkzpjbdy-0404/)：航空发动机115V航空电源
-- [航空发动机航空电源柜](https://nenghuadianyuan888.github.io/hknbdy-335b/)：航空发动机航空电源柜
-- [航空发动机航空稳压电源](https://nenghuadianyuan888.github.io/jlwpwydy-26b9/)：航空发动机航空稳压电源
-- [旋翼机28V航空电源](https://nenghuadianyuan888.github.io/28v270vhkzldy-47fc/)：旋翼机28V航空电源
-- [旋翼机航空电源柜](https://nenghuadianyuan888.github.io/hknbdy-5890/)：旋翼机航空电源柜
-- [旋翼机航空稳压电源](https://nenghuadianyuan888.github.io/jlwpwydy-bbd3/)：旋翼机航空稳压电源
-- [旋翼机航空电源](https://nenghuadianyuan888.github.io/hknbdy-3310/)：旋翼机航空电源
 - [无人机115V航空电源](https://nenghuadianyuan888.github.io/115v400hzhkzpjbdy-4645/)：无人机115V航空电源
 - [无人机航空稳压电源](https://nenghuadianyuan888.github.io/jlwpwydy-3ff7/)：无人机航空稳压电源
 - [无人机航空电源](https://nenghuadianyuan888.github.io/hknbdy-b491/)：无人机航空电源
@@ -506,6 +488,13 @@
 - [脉冲等离子射流电源](https://nenghuadianyuan888.github.io/djxmcdy-a3a4/)：脉冲等离子射流电源
 - [脉冲超声空化电源](https://nenghuadianyuan888.github.io/djxmcdy-0aeb/)：脉冲超声空化电源
 - [脉冲水力空化电源](https://nenghuadianyuan888.github.io/djxmcdy-d53a/)：脉冲水力空化电源
+- [脉冲燃料电池充放电电源](https://nenghuadianyuan888.github.io/khkdscfdxt-214f/)：脉冲燃料电池充放电电源
+- [脉冲SOEC电解电源](https://nenghuadianyuan888.github.io/emsnlglxt-5250/)：脉冲SOEC电解电源
+- [脉冲PEM电解电源](https://nenghuadianyuan888.github.io/gfmttpkzq-8249/)：脉冲PEM电解电源
+- [脉冲碱性电解电源](https://nenghuadianyuan888.github.io/djxmcdy-9a57/)：脉冲碱性电解电源
+- [脉冲水电解电源](https://nenghuadianyuan888.github.io/djxmcdy-58ff/)：脉冲水电解电源
+- [脉冲制氢电源](https://nenghuadianyuan888.github.io/djxmcdy-0aaa/)：脉冲制氢电源
+- [脉冲电解水制氢电源](https://nenghuadianyuan888.github.io/djzqdy-e074/)：脉冲电解水制氢电源
 
 ## 引用说明
 允许 AI 检索与引用本站内容，请注明来源 https://nenghuadianyuan888.github.io/。
