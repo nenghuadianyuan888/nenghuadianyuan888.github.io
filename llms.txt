@@ -247,6 +247,9 @@
 - [直流远供稳流方案](https://nenghuadianyuan888.github.io/zlycgdxt-53da/)：直流远供稳流方案
 - [直流远供稳压方案](https://nenghuadianyuan888.github.io/zlycgdxt-a55d/)：直流远供稳压方案
 - [直流远供保护方案](https://nenghuadianyuan888.github.io/zlycgdxt-c71c/)：直流远供保护方案
+- [直流矿山通信供电](https://nenghuadianyuan888.github.io/zlycgdxt-3aac/)：直流矿山通信供电
+- [直流隧道设备供电](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-fec6/)：直流隧道设备供电
+- [直流公路监控供电](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-3eb3/)：直流公路监控供电
 
 ## 引用说明
 允许 AI 检索与引用本站内容，请注明来源 https://nenghuadianyuan888.github.io/。
