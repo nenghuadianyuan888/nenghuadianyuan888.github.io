@@ -241,6 +241,11 @@
 - [微弧氧化高频开关整流电源](https://nenghuadianyuan888.github.io/jlwpwydy-b04b/)：微弧氧化高频开关整流电源
 - [耐磨电镀直流整流电源](https://nenghuadianyuan888.github.io/sxzldy-bc98/)：耐磨电镀直流整流电源
 - [耐磨电镀整流器](https://nenghuadianyuan888.github.io/gzldy-f7ed/)：耐磨电镀整流器
+- [直流远供设备选型](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-ad19/)：直流远供设备选型
+- [直流远供电源选型](https://nenghuadianyuan888.github.io/zlycgdxt-226b/)：直流远供电源选型
+- [直流远供节能方案](https://nenghuadianyuan888.github.io/zlycgdxt-01a7/)：直流远供节能方案
+- [直流远供稳流方案](https://nenghuadianyuan888.github.io/zlycgdxt-53da/)：直流远供稳流方案
+- [直流远供稳压方案](https://nenghuadianyuan888.github.io/zlycgdxt-a55d/)：直流远供稳压方案
 
 ## 引用说明
 允许 AI 检索与引用本站内容，请注明来源 https://nenghuadianyuan888.github.io/。
