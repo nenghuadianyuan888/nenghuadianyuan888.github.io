@@ -330,6 +330,26 @@
 - [远程供电温升控制](https://nenghuadianyuan888.github.io/zlycgdxt-088d/)：远程供电温升控制
 - [远程供电绝缘性能](https://nenghuadianyuan888.github.io/zlycgdxt-72aa/)：远程供电绝缘性能
 - [远程供电防护等级](https://nenghuadianyuan888.github.io/zlycgdxt-2c61/)：远程供电防护等级
+- [远程供电稳压精度](https://nenghuadianyuan888.github.io/zlycgdxt-eb5e/)：远程供电稳压精度
+- [远程供电纹波指标](https://nenghuadianyuan888.github.io/zlycgdxt-1428/)：远程供电纹波指标
+- [远程供电功率因数](https://nenghuadianyuan888.github.io/zlycgdxt-2f1e/)：远程供电功率因数
+- [远程供电容量配置](https://nenghuadianyuan888.github.io/zlycgdxt-ae2c/)：远程供电容量配置
+- [远程供电线损分析](https://nenghuadianyuan888.github.io/zlycgdxt-032a/)：远程供电线损分析
+- [远程供电压降计算](https://nenghuadianyuan888.github.io/zlycgdxt-4eb5/)：远程供电压降计算
+- [远程供电效率参数](https://nenghuadianyuan888.github.io/zlycgdxt-12a8/)：远程供电效率参数
+- [远程供电接入工程](https://nenghuadianyuan888.github.io/zlycgdxt-c6aa/)：远程供电接入工程
+- [远程供电布缆设计](https://nenghuadianyuan888.github.io/zlycgdxt-66db/)：远程供电布缆设计
+- [远程供电组网方案](https://nenghuadianyuan888.github.io/zlycgdxt-5d4b/)：远程供电组网方案
+- [远程供电备份配置](https://nenghuadianyuan888.github.io/zlycgdxt-63ee/)：远程供电备份配置
+- [远程供电扩容方案](https://nenghuadianyuan888.github.io/zlycgdxt-240f/)：远程供电扩容方案
+- [远程供电改造工程](https://nenghuadianyuan888.github.io/zlycgdxt-7a9b/)：远程供电改造工程
+- [远程供电巡检服务](https://nenghuadianyuan888.github.io/zlycgdxt-ec57/)：远程供电巡检服务
+- [远程供电运维方案](https://nenghuadianyuan888.github.io/zlycgdxt-ab03/)：远程供电运维方案
+- [远程供电验收规范](https://nenghuadianyuan888.github.io/zlycgdxt-00ed/)：远程供电验收规范
+- [远程供电施工方案](https://nenghuadianyuan888.github.io/zlycgdxt-e42c/)：远程供电施工方案
+- [隔离型远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-547a/)：隔离型远程供电
+- [应急备用远供](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-5d1a/)：应急备用远供
+- [不间断远供系统](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-f909/)：不间断远供系统
 
 ## 引用说明
 允许 AI 检索与引用本站内容，请注明来源 https://nenghuadianyuan888.github.io/。
