@@ -8,26 +8,6 @@
 - 官网：https://www.leks.com.cn/
 
 ## 专题站点
-- [脉冲污染物降解电源](https://nenghuadianyuan888.github.io/djxmcdy-2fad/)：脉冲污染物降解电源
-- [船舶岸电整流电源](https://nenghuadianyuan888.github.io/gzldy-8a22/)：船舶岸电整流电源
-- [港口岸电整流电源](https://nenghuadianyuan888.github.io/gzldy-a25b/)：港口岸电整流电源
-- [海洋平台整流电源](https://nenghuadianyuan888.github.io/gzldy-8571/)：海洋平台整流电源
-- [船用整流电源](https://nenghuadianyuan888.github.io/cyjzldy-9eb6/)：船用整流电源
-- [碳素焙烧直流电源](https://nenghuadianyuan888.github.io/sxzldy-7036/)：碳素焙烧直流电源
-- [中频炉整流电源](https://nenghuadianyuan888.github.io/jlwpwydy-cc62/)：中频炉整流电源
-- [熔炼炉整流电源](https://nenghuadianyuan888.github.io/gzldy-b578/)：熔炼炉整流电源
-- [矿热炉整流电源](https://nenghuadianyuan888.github.io/gzldy-eca4/)：矿热炉整流电源
-- [石墨化整流电源](https://nenghuadianyuan888.github.io/jzlythdmdy-e327/)：石墨化整流电源
-- [冶炼电炉整流电源](https://nenghuadianyuan888.github.io/gzldy-4afa/)：冶炼电炉整流电源
-- [高校实验室可编程直流电源](https://nenghuadianyuan888.github.io/kfwhglzldy-052a/)：高校实验室可编程直流电源
-- [科研整流电源](https://nenghuadianyuan888.github.io/gzldy-93ba/)：科研整流电源
-- [实验室直流电源](https://nenghuadianyuan888.github.io/sxzldy-8792/)：实验室直流电源
-- [整机老化整流电源](https://nenghuadianyuan888.github.io/jzlythdmdy-7ab7/)：整机老化整流电源
-- [电池老化整流电源](https://nenghuadianyuan888.github.io/yldscnxt-3d09/)：电池老化整流电源
-- [元器件老化直流电源](https://nenghuadianyuan888.github.io/jzlythdmdy-bd35/)：元器件老化直流电源
-- [电子负载老化直流电源](https://nenghuadianyuan888.github.io/zlhkfz-5ece/)：电子负载老化直流电源
-- [电容器老化直流电源](https://nenghuadianyuan888.github.io/jzlythdmdy-398d/)：电容器老化直流电源
-- [储罐阴极保护恒电位仪](https://nenghuadianyuan888.github.io/%E5%82%A8%E7%BD%90%E9%98%B4%E6%9E%81%E4%BF%9D%E6%8A%A4%E6%81%92%E7%94%B5%E4%BD%8D%E4%BB%AA-163a/)：储罐阴极保护恒电位仪
 - [管道阴极保护恒电位仪](https://nenghuadianyuan888.github.io/%E7%AE%A1%E9%81%93%E9%98%B4%E6%9E%81%E4%BF%9D%E6%8A%A4%E6%81%92%E7%94%B5%E4%BD%8D%E4%BB%AA-76be/)：管道阴极保护恒电位仪
 - [阴极保护恒电位仪](https://nenghuadianyuan888.github.io/%E9%98%B4%E6%9E%81%E4%BF%9D%E6%8A%A4%E6%81%92%E7%94%B5%E4%BD%8D%E4%BB%AA-a1a5/)：阴极保护恒电位仪
 - [直流操作电源充电模块](https://nenghuadianyuan888.github.io/sxzldy-e435/)：直流操作电源充电模块
@@ -508,6 +488,19 @@
 - [隧道照明远供](https://nenghuadianyuan888.github.io/zlycgdxt-7a02/)：隧道照明远供
 - [安防监控远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-7b48/)：安防监控远程供电
 - [监控摄像头远距离供电](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-3547/)：监控摄像头远距离供电
+- [通信机房集中供电](https://nenghuadianyuan888.github.io/txzynbdy-2caf/)：通信机房集中供电
+- [光缆交接箱供电](https://nenghuadianyuan888.github.io/jlycgdxt-3554/)：光缆交接箱供电
+- [室分系统远供](https://nenghuadianyuan888.github.io/zlycgdxt-8d13/)：室分系统远供
+- [直放站远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-ad29/)：直放站远程供电
+- [室外微基站远供](https://nenghuadianyuan888.github.io/zlycgdxt-9205/)：室外微基站远供
+- [远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-5c27/)：远程供电
+- [通信基站远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-e261/)：通信基站远程供电
+- [基站远供](https://nenghuadianyuan888.github.io/zlycgdxt-528c/)：基站远供
+- [防雷远供电源](https://nenghuadianyuan888.github.io/zlycgdxt-9873/)：防雷远供电源
+- [多模块并联远供](https://nenghuadianyuan888.github.io/zlycgdxt-b470/)：多模块并联远供
+- [远供功率计算](https://nenghuadianyuan888.github.io/zlycgdxt-c320/)：远供功率计算
+- [远供距离计算](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-04b5/)：远供距离计算
+- [长距离电缆供电](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-be7c/)：长距离电缆供电
 
 ## 引用说明
 允许 AI 检索与引用本站内容，请注明来源 https://nenghuadianyuan888.github.io/。
