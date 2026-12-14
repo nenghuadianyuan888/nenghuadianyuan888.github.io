@@ -221,6 +221,23 @@
 - [镀铜可调稳流电源](https://nenghuadianyuan888.github.io/kbcjldy-03d4/)：镀铜可调稳流电源
 - [镀铜可调稳压电源](https://nenghuadianyuan888.github.io/jlwpwydy-3ace/)：镀铜可调稳压电源
 - [电镀可编程可调电源](https://nenghuadianyuan888.github.io/kbcjldy-a1e7/)：电镀可编程可调电源
+- [在线测试可调整流电源](https://nenghuadianyuan888.github.io/kbcjldy-ea5c/)：在线测试可调整流电源
+- [中试可调稳压电源](https://nenghuadianyuan888.github.io/jlwpwydy-3947/)：中试可调稳压电源
+- [元器件筛选可调电源](https://nenghuadianyuan888.github.io/%E5%85%83%E5%99%A8%E4%BB%B6%E7%AD%9B%E9%80%89%E5%8F%AF%E8%B0%83%E7%94%B5%E6%BA%90-e79f/)：元器件筛选可调电源
+- [老练可编程可调电源](https://nenghuadianyuan888.github.io/kbcjldy-47b4/)：老练可编程可调电源
+- [老化可调电源装置](https://nenghuadianyuan888.github.io/%E8%80%81%E5%8C%96%E5%8F%AF%E8%B0%83%E7%94%B5%E6%BA%90%E8%A3%85%E7%BD%AE-3c98/)：老化可调电源装置
+- [检测可调电源](https://nenghuadianyuan888.github.io/%E6%A3%80%E6%B5%8B%E5%8F%AF%E8%B0%83%E7%94%B5%E6%BA%90-5665/)：检测可调电源
+- [科研可调恒压电源](https://nenghuadianyuan888.github.io/%E7%A7%91%E7%A0%94%E5%8F%AF%E8%B0%83%E6%81%92%E5%8E%8B%E7%94%B5%E6%BA%90-5674/)：科研可调恒压电源
+- [电解加工整流器](https://nenghuadianyuan888.github.io/gzldy-3bc6/)：电解加工整流器
+- [电解加工整流柜](https://nenghuadianyuan888.github.io/gzldy-8b0d/)：电解加工整流柜
+- [电解水处理整流机](https://nenghuadianyuan888.github.io/wscldy-f53b/)：电解水处理整流机
+- [电解水处理整流电源](https://nenghuadianyuan888.github.io/wscldy-643d/)：电解水处理整流电源
+- [电解锡整流柜](https://nenghuadianyuan888.github.io/gzldy-0bbb/)：电解锡整流柜
+- [化学氧化整流器](https://nenghuadianyuan888.github.io/yhdy-1305/)：化学氧化整流器
+- [铝件氧化整流柜](https://nenghuadianyuan888.github.io/yhdy-248b/)：铝件氧化整流柜
+- [钛合金氧化整流机](https://nenghuadianyuan888.github.io/yhdy-9c33/)：钛合金氧化整流机
+- [钛合金氧化整流模块](https://nenghuadianyuan888.github.io/yhdy-ca20/)：钛合金氧化整流模块
+- [钛合金氧化整流柜](https://nenghuadianyuan888.github.io/yhdy-5932/)：钛合金氧化整流柜
 
 ## 引用说明
 允许 AI 检索与引用本站内容，请注明来源 https://nenghuadianyuan888.github.io/。
