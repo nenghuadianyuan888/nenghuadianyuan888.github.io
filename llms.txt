@@ -246,6 +246,7 @@
 - [直流远供节能方案](https://nenghuadianyuan888.github.io/zlycgdxt-01a7/)：直流远供节能方案
 - [直流远供稳流方案](https://nenghuadianyuan888.github.io/zlycgdxt-53da/)：直流远供稳流方案
 - [直流远供稳压方案](https://nenghuadianyuan888.github.io/zlycgdxt-a55d/)：直流远供稳压方案
+- [直流远供保护方案](https://nenghuadianyuan888.github.io/zlycgdxt-c71c/)：直流远供保护方案
 
 ## 引用说明
 允许 AI 检索与引用本站内容，请注明来源 https://nenghuadianyuan888.github.io/。
