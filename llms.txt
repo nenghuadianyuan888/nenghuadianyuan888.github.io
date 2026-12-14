@@ -250,6 +250,26 @@
 - [直流矿山通信供电](https://nenghuadianyuan888.github.io/zlycgdxt-3aac/)：直流矿山通信供电
 - [直流隧道设备供电](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-fec6/)：直流隧道设备供电
 - [直流公路监控供电](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-3eb3/)：直流公路监控供电
+- [60V直流远供电源](https://nenghuadianyuan888.github.io/zlycgdxt-e2e0/)：60V直流远供电源
+- [36V直流远供电源](https://nenghuadianyuan888.github.io/zlycgdxt-58b9/)：36V直流远供电源
+- [220V直流远供电源](https://nenghuadianyuan888.github.io/28v270vhkzldy-478e/)：220V直流远供电源
+- [直流远供监控主机](https://nenghuadianyuan888.github.io/zlycgdxt-82e1/)：直流远供监控主机
+- [直流远供馈线柜](https://nenghuadianyuan888.github.io/zlycgdxt-17d7/)：直流远供馈线柜
+- [直流远供配电屏](https://nenghuadianyuan888.github.io/zlycgdxt-85d2/)：直流远供配电屏
+- [直流远供降压柜](https://nenghuadianyuan888.github.io/zlycgdxt-e2f5/)：直流远供降压柜
+- [直流远供升压柜](https://nenghuadianyuan888.github.io/zlycgdxt-27d9/)：直流远供升压柜
+- [直流远供变换器](https://nenghuadianyuan888.github.io/zlycgdxt-70d8/)：直流远供变换器
+- [直流远供模块电源](https://nenghuadianyuan888.github.io/zlycgdxt-f3d2/)：直流远供模块电源
+- [直流远供机柜](https://nenghuadianyuan888.github.io/zlycgdxt-15a9/)：直流远供机柜
+- [直流远供电源箱](https://nenghuadianyuan888.github.io/zlycgdxt-bd1c/)：直流远供电源箱
+- [直流远供电源屏](https://nenghuadianyuan888.github.io/zlycgdxt-8626/)：直流远供电源屏
+- [直流远供充电电源](https://nenghuadianyuan888.github.io/zlycgdxt-993c/)：直流远供充电电源
+- [直流远供恒流电源](https://nenghuadianyuan888.github.io/zlycgdxt-e275/)：直流远供恒流电源
+- [直流远供稳压电源](https://nenghuadianyuan888.github.io/zlycgdxt-ae7c/)：直流远供稳压电源
+- [直流远供变换电源](https://nenghuadianyuan888.github.io/zlycgdxt-9c43/)：直流远供变换电源
+- [直流远供整流电源](https://nenghuadianyuan888.github.io/zlycgdxt-7362/)：直流远供整流电源
+- [直流远供油田计量供电](https://nenghuadianyuan888.github.io/zlycgdxt-88b4/)：直流远供油田计量供电
+- [直流远供矿区调度供电](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-e40d/)：直流远供矿区调度供电
 
 ## 引用说明
 允许 AI 检索与引用本站内容，请注明来源 https://nenghuadianyuan888.github.io/。
