@@ -8,14 +8,6 @@
 - 官网：https://www.leks.com.cn/
 
 ## 专题站点
-- [无人机115V航空电源](https://nenghuadianyuan888.github.io/115v400hzhkzpjbdy-4645/)：无人机115V航空电源
-- [无人机航空稳压电源](https://nenghuadianyuan888.github.io/jlwpwydy-3ff7/)：无人机航空稳压电源
-- [无人机航空电源](https://nenghuadianyuan888.github.io/hknbdy-b491/)：无人机航空电源
-- [固定翼飞机270V航空电源](https://nenghuadianyuan888.github.io/28v270vhkzldy-d37c/)：固定翼飞机270V航空电源
-- [直升机115V航空电源](https://nenghuadianyuan888.github.io/115v400hzhkzpjbdy-42df/)：直升机115V航空电源
-- [直升机航空电源模块](https://nenghuadianyuan888.github.io/28v270vhkzldy-36a2/)：直升机航空电源模块
-- [直升机机载电源](https://nenghuadianyuan888.github.io/zlhkfz-c29b/)：直升机机载电源
-- [直升机航空静变电源](https://nenghuadianyuan888.github.io/115v400hzhkzpjbdy-b787/)：直升机航空静变电源
 - [直升机航空变频电源](https://nenghuadianyuan888.github.io/bpdy-1dba/)：直升机航空变频电源
 - [直升机航空交流电源](https://nenghuadianyuan888.github.io/28v270vhkzldy-670e/)：直升机航空交流电源
 - [化纤纺丝高压测试电源](https://nenghuadianyuan888.github.io/gyzldy-5b2d/)：化纤纺丝高压测试电源
@@ -495,6 +487,21 @@
 - [脉冲水电解电源](https://nenghuadianyuan888.github.io/djxmcdy-58ff/)：脉冲水电解电源
 - [脉冲制氢电源](https://nenghuadianyuan888.github.io/djxmcdy-0aaa/)：脉冲制氢电源
 - [脉冲电解水制氢电源](https://nenghuadianyuan888.github.io/djzqdy-e074/)：脉冲电解水制氢电源
+- [油气脉冲处理电源](https://nenghuadianyuan888.github.io/djxmcdy-acd9/)：油气脉冲处理电源
+- [油田脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-7b26/)：油田脉冲电源
+- [煤矿脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-fdaf/)：煤矿脉冲电源
+- [矿用脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-3647/)：矿用脉冲电源
+- [井下脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-08f0/)：井下脉冲电源
+- [海洋平台脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-1b59/)：海洋平台脉冲电源
+- [舰船脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-a534/)：舰船脉冲电源
+- [轨道交通脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-5964/)：轨道交通脉冲电源
+- [航天脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-750c/)：航天脉冲电源
+- [航空脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-ce54/)：航空脉冲电源
+- [机载脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-d3e5/)：机载脉冲电源
+- [车载脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-177d/)：车载脉冲电源
+- [船用脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-bd3e/)：船用脉冲电源
+- [防爆脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-5556/)：防爆脉冲电源
+- [特种脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-b08c/)：特种脉冲电源
 
 ## 引用说明
 允许 AI 检索与引用本站内容，请注明来源 https://nenghuadianyuan888.github.io/。
