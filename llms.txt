@@ -450,6 +450,26 @@
 - [景区视频监控供电](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-5523/)：景区视频监控供电
 - [部队营区监控供电](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-fdf6/)：部队营区监控供电
 - [抗洪抢险临时供电](https://nenghuadianyuan888.github.io/%E6%8A%97%E6%B4%AA%E6%8A%A2%E9%99%A9%E4%B8%B4%E6%97%B6%E4%BE%9B%E7%94%B5-ffaa/)：抗洪抢险临时供电
+- [应急通信基站远供](https://nenghuadianyuan888.github.io/zlycgdxt-ee42/)：应急通信基站远供
+- [无线微站供电设备](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-7f46/)：无线微站供电设备
+- [室内分布系统远供](https://nenghuadianyuan888.github.io/zlycgdxt-eb65/)：室内分布系统远供
+- [直放站信号远供电源](https://nenghuadianyuan888.github.io/zlycgdxt-f25b/)：直放站信号远供电源
+- [通信光缆中继供电](https://nenghuadianyuan888.github.io/txzynbdy-cb2b/)：通信光缆中继供电
+- [农业大棚远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-ac66/)：农业大棚远程供电
+- [养殖基地监控供电](https://nenghuadianyuan888.github.io/%E5%85%BB%E6%AE%96%E5%9F%BA%E5%9C%B0%E7%9B%91%E6%8E%A7%E4%BE%9B%E7%94%B5-d58b/)：养殖基地监控供电
+- [山区通信设备供电](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-b94f/)：山区通信设备供电
+- [偏远村落远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-cafa/)：偏远村落远程供电
+- [输变电线路监测供电](https://nenghuadianyuan888.github.io/tljcnbdy-3d92/)：输变电线路监测供电
+- [变电站设备远供](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-9a21/)：变电站设备远供
+- [加油站监控远供](https://nenghuadianyuan888.github.io/zlycgdxt-533c/)：加油站监控远供
+- [港口码头监控供电](https://nenghuadianyuan888.github.io/%E6%B8%AF%E5%8F%A3%E7%A0%81%E5%A4%B4%E7%9B%91%E6%8E%A7%E4%BE%9B%E7%94%B5-6b30/)：港口码头监控供电
+- [园区监控远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-bd16/)：园区监控远程供电
+- [智慧路灯远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-c08d/)：智慧路灯远程供电
+- [边缘计算节点供电](https://nenghuadianyuan888.github.io/%E8%BE%B9%E7%BC%98%E8%AE%A1%E7%AE%97%E8%8A%82%E7%82%B9%E4%BE%9B%E7%94%B5-beae/)：边缘计算节点供电
+- [无人值守机房远供](https://nenghuadianyuan888.github.io/zlycgdxt-282f/)：无人值守机房远供
+- [气象站野外供电](https://nenghuadianyuan888.github.io/%E6%B0%94%E8%B1%A1%E7%AB%99%E9%87%8E%E5%A4%96%E4%BE%9B%E7%94%B5-91ec/)：气象站野外供电
+- [河道水文站远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-8fab/)：河道水文站远程供电
+- [水利大坝监测供电](https://nenghuadianyuan888.github.io/flfdbwnbq-2029/)：水利大坝监测供电
 
 ## 引用说明
 允许 AI 检索与引用本站内容，请注明来源 https://nenghuadianyuan888.github.io/。
