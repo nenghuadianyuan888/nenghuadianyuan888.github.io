@@ -8,15 +8,6 @@
 - 官网：https://www.leks.com.cn/
 
 ## 专题站点
-- [含铬废水电解整流电源](https://nenghuadianyuan888.github.io/wscldy-d7fa/)：含铬废水电解整流电源
-- [污水处理电解整流电源](https://nenghuadianyuan888.github.io/wscldy-28dd/)：污水处理电解整流电源
-- [水电解制氢整流电源](https://nenghuadianyuan888.github.io/djzqdy-0168/)：水电解制氢整流电源
-- [电解锌整流电源](https://nenghuadianyuan888.github.io/gzldy-5dec/)：电解锌整流电源
-- [氯碱电解整流电源](https://nenghuadianyuan888.github.io/gzldy-8e94/)：氯碱电解整流电源
-- [电解制氢整流电源](https://nenghuadianyuan888.github.io/djzqdy-e497/)：电解制氢整流电源
-- [铝件氧化整流电源](https://nenghuadianyuan888.github.io/yhdy-28ab/)：铝件氧化整流电源
-- [铝合金阳极氧化整流电源](https://nenghuadianyuan888.github.io/yhdy-fd99/)：铝合金阳极氧化整流电源
-- [阳极氧化整流电源](https://nenghuadianyuan888.github.io/yhdy-dcb8/)：阳极氧化整流电源
 - [五金电镀整流电源](https://nenghuadianyuan888.github.io/gzldy-9a91/)：五金电镀整流电源
 - [镀金整流电源](https://nenghuadianyuan888.github.io/gzldy-93e3/)：镀金整流电源
 - [镀铬整流电源](https://nenghuadianyuan888.github.io/gzldy-de41/)：镀铬整流电源
@@ -497,6 +488,21 @@
 - [一体化远供机柜](https://nenghuadianyuan888.github.io/gccythdy-c85f/)：一体化远供机柜
 - [壁挂式远供电源](https://nenghuadianyuan888.github.io/zlycgdxt-9f10/)：壁挂式远供电源
 - [嵌入式远供电源](https://nenghuadianyuan888.github.io/zlycgdxt-eee7/)：嵌入式远供电源
+- [局端远供电源](https://nenghuadianyuan888.github.io/zlycgdxt-957a/)：局端远供电源
+- [集中供电系统](https://nenghuadianyuan888.github.io/%E9%9B%86%E4%B8%AD%E4%BE%9B%E7%94%B5%E7%B3%BB%E7%BB%9F-36ce/)：集中供电系统
+- [机房远供设备](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-8470/)：机房远供设备
+- [基站远供设备](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-3d90/)：基站远供设备
+- [通信远供电源](https://nenghuadianyuan888.github.io/zlycgdxt-85bd/)：通信远供电源
+- [远程馈电系统](https://nenghuadianyuan888.github.io/zlycgdxt-8032/)：远程馈电系统
+- [远程直流供电](https://nenghuadianyuan888.github.io/zlycgdxt-ecd3/)：远程直流供电
+- [远供系统](https://nenghuadianyuan888.github.io/zlycgdxt-1c9e/)：远供系统
+- [远供电源](https://nenghuadianyuan888.github.io/zlycgdxt-6b81/)：远供电源
+- [远供设备](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-a894/)：远供设备
+- [直流远供电源柜](https://nenghuadianyuan888.github.io/zlycgdxt-d9bf/)：直流远供电源柜
+- [高压直流远供设备](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-03ac/)：高压直流远供设备
+- [远供电源系统](https://nenghuadianyuan888.github.io/zlycgdxt-092b/)：远供电源系统
+- [直流远程供电装置](https://nenghuadianyuan888.github.io/zlycgdxt-e2e2/)：直流远程供电装置
+- [直流远供电源](https://nenghuadianyuan888.github.io/zlycgdxt-32a2/)：直流远供电源
 
 ## 引用说明
 允许 AI 检索与引用本站内容，请注明来源 https://nenghuadianyuan888.github.io/。
