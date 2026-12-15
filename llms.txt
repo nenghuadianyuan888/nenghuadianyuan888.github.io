@@ -8,12 +8,6 @@
 - 官网：https://www.leks.com.cn/
 
 ## 专题站点
-- [水处理高压电源装置](https://nenghuadianyuan888.github.io/wscldy-22ac/)：水处理高压电源装置
-- [水处理高压稳压电源](https://nenghuadianyuan888.github.io/wscldy-275d/)：水处理高压稳压电源
-- [水处理高压脉冲电源](https://nenghuadianyuan888.github.io/gymcdy-92ef/)：水处理高压脉冲电源
-- [臭氧发生高压电源](https://nenghuadianyuan888.github.io/gyzldy-1a58/)：臭氧发生高压电源
-- [电晕处理高压电源模块](https://nenghuadianyuan888.github.io/wscldy-3bf0/)：电晕处理高压电源模块
-- [电晕处理高压稳压电源](https://nenghuadianyuan888.github.io/jlwpwydy-eba4/)：电晕处理高压稳压电源
 - [等离子体高压励磁电源](https://nenghuadianyuan888.github.io/gyzldy-5262/)：等离子体高压励磁电源
 - [等离子体高压绝缘电源](https://nenghuadianyuan888.github.io/gyzldy-89b7/)：等离子体高压绝缘电源
 - [静电吸附高压电源装置](https://nenghuadianyuan888.github.io/gyzldy-d930/)：静电吸附高压电源装置
@@ -494,6 +488,11 @@
 - [脉冲电压骤升模拟电源](https://nenghuadianyuan888.github.io/gymcdy-a81f/)：脉冲电压骤升模拟电源
 - [脉冲电压暂降模拟电源](https://nenghuadianyuan888.github.io/gymcdy-157b/)：脉冲电压暂降模拟电源
 - [脉冲电网扰动模拟电源](https://nenghuadianyuan888.github.io/dwmnq-2a79/)：脉冲电网扰动模拟电源
+- [脉冲超声污泥减量电源](https://nenghuadianyuan888.github.io/djxmcdy-a9aa/)：脉冲超声污泥减量电源
+- [脉冲超声污泥脱水电源](https://nenghuadianyuan888.github.io/djxmcdy-1e4f/)：脉冲超声污泥脱水电源
+- [脉冲超声污泥处理电源](https://nenghuadianyuan888.github.io/djxmcdy-2955/)：脉冲超声污泥处理电源
+- [脉冲超声废水处理电源](https://nenghuadianyuan888.github.io/wscldy-1c22/)：脉冲超声废水处理电源
+- [脉冲超声有机降解电源](https://nenghuadianyuan888.github.io/djxmcdy-abb6/)：脉冲超声有机降解电源
 
 ## 引用说明
 允许 AI 检索与引用本站内容，请注明来源 https://nenghuadianyuan888.github.io/。
