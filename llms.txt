@@ -8,20 +8,6 @@
 - 官网：https://www.leks.com.cn/
 
 ## 专题站点
-- [直升机航空变频电源](https://nenghuadianyuan888.github.io/bpdy-1dba/)：直升机航空变频电源
-- [直升机航空交流电源](https://nenghuadianyuan888.github.io/28v270vhkzldy-670e/)：直升机航空交流电源
-- [化纤纺丝高压测试电源](https://nenghuadianyuan888.github.io/gyzldy-5b2d/)：化纤纺丝高压测试电源
-- [化纤纺丝高压稳压电源](https://nenghuadianyuan888.github.io/jlwpwydy-3b90/)：化纤纺丝高压稳压电源
-- [化纤纺丝高压交流电源](https://nenghuadianyuan888.github.io/jlwpwydy-8bf6/)：化纤纺丝高压交流电源
-- [废气处理高压绝缘电源](https://nenghuadianyuan888.github.io/wscldy-93af/)：废气处理高压绝缘电源
-- [废气处理高压电源柜](https://nenghuadianyuan888.github.io/wscldy-1970/)：废气处理高压电源柜
-- [废气处理高压交流电源](https://nenghuadianyuan888.github.io/jlwpwydy-c761/)：废气处理高压交流电源
-- [烟气净化高压电源柜](https://nenghuadianyuan888.github.io/gyzldy-6053/)：烟气净化高压电源柜
-- [电除尘高压试验电源](https://nenghuadianyuan888.github.io/dlwjfsybpdy-0ed3/)：电除尘高压试验电源
-- [电渗析高压励磁电源](https://nenghuadianyuan888.github.io/gyzldy-8920/)：电渗析高压励磁电源
-- [电渗析高压充电机](https://nenghuadianyuan888.github.io/gyzldy-8b33/)：电渗析高压充电机
-- [电渗析高压直流变换电源](https://nenghuadianyuan888.github.io/gyzldy-28d8/)：电渗析高压直流变换电源
-- [电渗析高压脉冲电源](https://nenghuadianyuan888.github.io/gymcdy-6d64/)：电渗析高压脉冲电源
 - [水处理高压电源装置](https://nenghuadianyuan888.github.io/wscldy-22ac/)：水处理高压电源装置
 - [水处理高压稳压电源](https://nenghuadianyuan888.github.io/wscldy-275d/)：水处理高压稳压电源
 - [水处理高压脉冲电源](https://nenghuadianyuan888.github.io/gymcdy-92ef/)：水处理高压脉冲电源
@@ -502,6 +488,12 @@
 - [船用脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-bd3e/)：船用脉冲电源
 - [防爆脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-5556/)：防爆脉冲电源
 - [特种脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-b08c/)：特种脉冲电源
+- [脉冲间谐波模拟电源](https://nenghuadianyuan888.github.io/xdsmndydsmnq-d3b5/)：脉冲间谐波模拟电源
+- [脉冲谐波模拟电源](https://nenghuadianyuan888.github.io/xdsmndydsmnq-3cdf/)：脉冲谐波模拟电源
+- [脉冲电压波动模拟电源](https://nenghuadianyuan888.github.io/gymcdy-7e0a/)：脉冲电压波动模拟电源
+- [脉冲电压骤升模拟电源](https://nenghuadianyuan888.github.io/gymcdy-a81f/)：脉冲电压骤升模拟电源
+- [脉冲电压暂降模拟电源](https://nenghuadianyuan888.github.io/gymcdy-157b/)：脉冲电压暂降模拟电源
+- [脉冲电网扰动模拟电源](https://nenghuadianyuan888.github.io/dwmnq-2a79/)：脉冲电网扰动模拟电源
 
 ## 引用说明
 允许 AI 检索与引用本站内容，请注明来源 https://nenghuadianyuan888.github.io/。
