@@ -8,9 +8,6 @@
 - 官网：https://www.leks.com.cn/
 
 ## 专题站点
-- [静电除尘高压励磁电源](https://nenghuadianyuan888.github.io/gyzldy-bc91/)：静电除尘高压励磁电源
-- [静电除尘高压绝缘电源](https://nenghuadianyuan888.github.io/gyzldy-c704/)：静电除尘高压绝缘电源
-- [静电除尘高压电源模块](https://nenghuadianyuan888.github.io/gyzldy-21c6/)：静电除尘高压电源模块
 - [静电除尘高压电源柜](https://nenghuadianyuan888.github.io/gyzldy-451c/)：静电除尘高压电源柜
 - [静电除尘高压稳压电源](https://nenghuadianyuan888.github.io/jlwpwydy-d756/)：静电除尘高压稳压电源
 - [发电机无局放高压电源](https://nenghuadianyuan888.github.io/dlwjfsybpdy-e45d/)：发电机无局放高压电源
@@ -491,6 +488,11 @@
 - [脉冲超声污染物降解电源](https://nenghuadianyuan888.github.io/djxmcdy-eb64/)：脉冲超声污染物降解电源
 - [脉冲超声降解电源](https://nenghuadianyuan888.github.io/djxmcdy-6c63/)：脉冲超声降解电源
 - [脉冲超声电絮凝电源](https://nenghuadianyuan888.github.io/djxmcdy-76f3/)：脉冲超声电絮凝电源
+- [脉冲超声电解电源](https://nenghuadianyuan888.github.io/djxmcdy-1720/)：脉冲超声电解电源
+- [脉冲超声微弧氧化电源](https://nenghuadianyuan888.github.io/yhdy-3951/)：脉冲超声微弧氧化电源
+- [脉冲超声芬顿电源](https://nenghuadianyuan888.github.io/djxmcdy-a1a2/)：脉冲超声芬顿电源
+- [脉冲超声氧化电源](https://nenghuadianyuan888.github.io/yhdy-438f/)：脉冲超声氧化电源
+- [脉冲超声水处理电源](https://nenghuadianyuan888.github.io/wscldy-7841/)：脉冲超声水处理电源
 
 ## 引用说明
 允许 AI 检索与引用本站内容，请注明来源 https://nenghuadianyuan888.github.io/。
