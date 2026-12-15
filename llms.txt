@@ -8,26 +8,6 @@
 - 官网：https://www.leks.com.cn/
 
 ## 专题站点
-- [高温型远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-8c87/)：高温型远程供电
-- [显示屏远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-5909/)：显示屏远程供电
-- [信号灯远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-d0b9/)：信号灯远程供电
-- [道闸远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-4463/)：道闸远程供电
-- [读卡器远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-daaf/)：读卡器远程供电
-- [探测器远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-e25f/)：探测器远程供电
-- [数据采集设备供电](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-0dcf/)：数据采集设备供电
-- [通信终端远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-e7e2/)：通信终端远程供电
-- [监测终端远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-e2ee/)：监测终端远程供电
-- [传感器远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-b570/)：传感器远程供电
-- [摄像机远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-c0fb/)：摄像机远程供电
-- [远供告警模块](https://nenghuadianyuan888.github.io/zlycgdxt-bc92/)：远供告警模块
-- [远供熔断器](https://nenghuadianyuan888.github.io/zlycgdxt-4004/)：远供熔断器
-- [远供配线架](https://nenghuadianyuan888.github.io/zlycgdxt-7385/)：远供配线架
-- [远供监控仪表](https://nenghuadianyuan888.github.io/zlycgdxt-afa9/)：远供监控仪表
-- [远供接地排](https://nenghuadianyuan888.github.io/zlycgdxt-c8de/)：远供接地排
-- [远供防雷模块](https://nenghuadianyuan888.github.io/zlycgdxt-9f57/)：远供防雷模块
-- [远供电源空开](https://nenghuadianyuan888.github.io/zlycgdxt-bda7/)：远供电源空开
-- [远供配电箱](https://nenghuadianyuan888.github.io/zlycgdxt-acb1/)：远供配电箱
-- [远供电缆接头](https://nenghuadianyuan888.github.io/zlycgdxt-d387/)：远供电缆接头
 - [远供电源端子](https://nenghuadianyuan888.github.io/zlycgdxt-3828/)：远供电源端子
 - [生态监测站点供电](https://nenghuadianyuan888.github.io/%E7%94%9F%E6%80%81%E7%9B%91%E6%B5%8B%E7%AB%99%E7%82%B9%E4%BE%9B%E7%94%B5-2442/)：生态监测站点供电
 - [水文雨量站供电](https://nenghuadianyuan888.github.io/%E6%B0%B4%E6%96%87%E9%9B%A8%E9%87%8F%E7%AB%99%E4%BE%9B%E7%94%B5-b4b6/)：水文雨量站供电
@@ -508,6 +488,26 @@
 - [间断脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-af51/)：间断脉冲电源
 - [直流叠加脉冲电源](https://nenghuadianyuan888.github.io/sxzldy-104e/)：直流叠加脉冲电源
 - [多回路脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-82e1/)：多回路脉冲电源
+- [晶体管脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-0c5e/)：晶体管脉冲电源
+- [RC弛张式脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-f7e1/)：RC弛张式脉冲电源
+- [电容储能脉冲电源](https://nenghuadianyuan888.github.io/yldscnxt-a4b9/)：电容储能脉冲电源
+- [晶闸管脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-3052/)：晶闸管脉冲电源
+- [MOS脉冲电源](https://nenghuadianyuan888.github.io/emsnlglxt-1ada/)：MOS脉冲电源
+- [IGBT脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-496e/)：IGBT脉冲电源
+- [开关型脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-00a5/)：开关型脉冲电源
+- [定制脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-989c/)：定制脉冲电源
+- [标准脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-f610/)：标准脉冲电源
+- [小功率脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-3a83/)：小功率脉冲电源
+- [大功率脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-c98a/)：大功率脉冲电源
+- [小型脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-2264/)：小型脉冲电源
+- [实验室脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-fc81/)：实验室脉冲电源
+- [工业脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-b322/)：工业脉冲电源
+- [节能脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-7cfb/)：节能脉冲电源
+- [低纹波脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-d829/)：低纹波脉冲电源
+- [高精度脉冲电源](https://nenghuadianyuan888.github.io/gjdhldy-60f9/)：高精度脉冲电源
+- [频率可调脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-6952/)：频率可调脉冲电源
+- [占空比可调脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-2383/)：占空比可调脉冲电源
+- [可调脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-6374/)：可调脉冲电源
 
 ## 引用说明
 允许 AI 检索与引用本站内容，请注明来源 https://nenghuadianyuan888.github.io/。
