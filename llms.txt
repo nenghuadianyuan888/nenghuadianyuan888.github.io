@@ -8,26 +8,6 @@
 - 官网：https://www.leks.com.cn/
 
 ## 专题站点
-- [直流远供变换电源](https://nenghuadianyuan888.github.io/zlycgdxt-9c43/)：直流远供变换电源
-- [直流远供整流电源](https://nenghuadianyuan888.github.io/zlycgdxt-7362/)：直流远供整流电源
-- [直流远供油田计量供电](https://nenghuadianyuan888.github.io/zlycgdxt-88b4/)：直流远供油田计量供电
-- [直流远供矿区调度供电](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-e40d/)：直流远供矿区调度供电
-- [直流远供水文站供电](https://nenghuadianyuan888.github.io/zlycgdxt-a19d/)：直流远供水文站供电
-- [直流远供边防雷达供电](https://nenghuadianyuan888.github.io/zlycgdxt-817a/)：直流远供边防雷达供电
-- [直流远供海岛站供电](https://nenghuadianyuan888.github.io/zlycgdxt-d212/)：直流远供海岛站供电
-- [直流远供机箱防护](https://nenghuadianyuan888.github.io/zlycgdxt-a7ff/)：直流远供机箱防护
-- [直流远供接头防护](https://nenghuadianyuan888.github.io/zlycgdxt-d365/)：直流远供接头防护
-- [直流远供线缆截面](https://nenghuadianyuan888.github.io/zlycgdxt-8bec/)：直流远供线缆截面
-- [直流远供传输距离](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-88f6/)：直流远供传输距离
-- [直流远供功率等级](https://nenghuadianyuan888.github.io/zlycgdxt-bec5/)：直流远供功率等级
-- [直流远供电流等级](https://nenghuadianyuan888.github.io/zlycgdxt-0096/)：直流远供电流等级
-- [直流远供电压等级](https://nenghuadianyuan888.github.io/zlycgdxt-1bb2/)：直流远供电压等级
-- [直流远供并联均流](https://nenghuadianyuan888.github.io/zlycgdxt-da17/)：直流远供并联均流
-- [直流远供均流控制](https://nenghuadianyuan888.github.io/zlycgdxt-2c9b/)：直流远供均流控制
-- [直流远供旁路切换](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-2975/)：直流远供旁路切换
-- [直流远供后备电源](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-42c2/)：直流远供后备电源
-- [直流远供蓄电池组](https://nenghuadianyuan888.github.io/zlycgdxt-ed3d/)：直流远供蓄电池组
-- [直流远供告警输出](https://nenghuadianyuan888.github.io/zlycgdxt-edcd/)：直流远供告警输出
 - [直流远供通信接口](https://nenghuadianyuan888.github.io/zlycgdxt-f60f/)：直流远供通信接口
 - [直流远供监测终端](https://nenghuadianyuan888.github.io/zlycgdxt-417c/)：直流远供监测终端
 - [直流远供电量计量](https://nenghuadianyuan888.github.io/zlycgdxt-04c2/)：直流远供电量计量
@@ -508,6 +488,26 @@
 - [脉冲挂镀整流器](https://nenghuadianyuan888.github.io/djxmcdy-fb30/)：脉冲挂镀整流器
 - [脉冲滚镀整流器](https://nenghuadianyuan888.github.io/djxmcdy-71f3/)：脉冲滚镀整流器
 - [脉冲仿古电镀电源](https://nenghuadianyuan888.github.io/djxmcdy-84ae/)：脉冲仿古电镀电源
+- [脉冲枪色电镀电源](https://nenghuadianyuan888.github.io/djxmcdy-f968/)：脉冲枪色电镀电源
+- [脉冲黑镍电源](https://nenghuadianyuan888.github.io/djxmcdy-e1ce/)：脉冲黑镍电源
+- [脉冲镀镍铁电源](https://nenghuadianyuan888.github.io/djxmcdy-c422/)：脉冲镀镍铁电源
+- [脉冲镀镍钴电源](https://nenghuadianyuan888.github.io/djxmcdy-cd52/)：脉冲镀镍钴电源
+- [脉冲镀铜锡电源](https://nenghuadianyuan888.github.io/djxmcdy-bb27/)：脉冲镀铜锡电源
+- [脉冲镀锌镍电源](https://nenghuadianyuan888.github.io/djxmcdy-5276/)：脉冲镀锌镍电源
+- [脉冲镀铁电源](https://nenghuadianyuan888.github.io/djxmcdy-d878/)：脉冲镀铁电源
+- [脉冲镀镉电源](https://nenghuadianyuan888.github.io/djxmcdy-2576/)：脉冲镀镉电源
+- [脉冲镀铅电源](https://nenghuadianyuan888.github.io/djxmcdy-ffd5/)：脉冲镀铅电源
+- [脉冲镀钴电源](https://nenghuadianyuan888.github.io/djxmcdy-202d/)：脉冲镀钴电源
+- [脉冲镀铂电源](https://nenghuadianyuan888.github.io/djxmcdy-845b/)：脉冲镀铂电源
+- [脉冲镀铑电源](https://nenghuadianyuan888.github.io/djxmcdy-355d/)：脉冲镀铑电源
+- [脉冲镀钯电源](https://nenghuadianyuan888.github.io/djxmcdy-d2a7/)：脉冲镀钯电源
+- [脉冲氰化电镀电源](https://nenghuadianyuan888.github.io/djxmcdy-2c83/)：脉冲氰化电镀电源
+- [脉冲无氰电镀电源](https://nenghuadianyuan888.github.io/djxmcdy-5113/)：脉冲无氰电镀电源
+- [脉冲光亮镀电源](https://nenghuadianyuan888.github.io/djxmcdy-a4d9/)：脉冲光亮镀电源
+- [脉冲整平电源](https://nenghuadianyuan888.github.io/djxmcdy-dd2a/)：脉冲整平电源
+- [脉冲加厚电源](https://nenghuadianyuan888.github.io/djxmcdy-3c60/)：脉冲加厚电源
+- [脉冲堆镀电源](https://nenghuadianyuan888.github.io/djxmcdy-8926/)：脉冲堆镀电源
+- [电刷镀脉冲电源](https://nenghuadianyuan888.github.io/djxmcdy-75f7/)：电刷镀脉冲电源
 
 ## 引用说明
 允许 AI 检索与引用本站内容，请注明来源 https://nenghuadianyuan888.github.io/。
