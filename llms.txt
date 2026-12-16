@@ -8,11 +8,6 @@
 - 官网：https://www.leks.com.cn/
 
 ## 专题站点
-- [远供](https://nenghuadianyuan888.github.io/zlycgdxt-44f8/)：远供
-- [升压远供](https://nenghuadianyuan888.github.io/zlycgdxt-23fd/)：升压远供
-- [直流升压远供](https://nenghuadianyuan888.github.io/zlycgdxt-44ac/)：直流升压远供
-- [一体化远供机柜](https://nenghuadianyuan888.github.io/gccythdy-c85f/)：一体化远供机柜
-- [壁挂式远供电源](https://nenghuadianyuan888.github.io/zlycgdxt-9f10/)：壁挂式远供电源
 - [嵌入式远供电源](https://nenghuadianyuan888.github.io/zlycgdxt-eee7/)：嵌入式远供电源
 - [局端远供电源](https://nenghuadianyuan888.github.io/zlycgdxt-957a/)：局端远供电源
 - [集中供电系统](https://nenghuadianyuan888.github.io/%E9%9B%86%E4%B8%AD%E4%BE%9B%E7%94%B5%E7%B3%BB%E7%BB%9F-36ce/)：集中供电系统
@@ -508,6 +503,11 @@
 - [模块化开关柜局放试验电源](https://nenghuadianyuan888.github.io/dlwjfsybpdy-dc64/)：模块化开关柜局放试验电源
 - [双向回馈开关柜局放试验电源](https://nenghuadianyuan888.github.io/dlwjfsybpdy-67eb/)：双向回馈开关柜局放试验电源
 - [水冷开关柜局放试验电源](https://nenghuadianyuan888.github.io/dlwjfsybpdy-2805/)：水冷开关柜局放试验电源
+- [户外机柜开关柜局放试验电源](https://nenghuadianyuan888.github.io/dlwjfsybpdy-b32b/)：户外机柜开关柜局放试验电源
+- [宽范围可编程开关柜局放试验电源](https://nenghuadianyuan888.github.io/kfwhglzldy-9e15/)：宽范围可编程开关柜局放试验电源
+- [并机冗余开关柜局放试验电源](https://nenghuadianyuan888.github.io/dlwjfsybpdy-f541/)：并机冗余开关柜局放试验电源
+- [高精度恒流开关柜局放试验电源](https://nenghuadianyuan888.github.io/gjdhldy-0d70/)：高精度恒流开关柜局放试验电源
+- [高频开关开关柜局放试验电源](https://nenghuadianyuan888.github.io/dlwjfsybpdy-a1fc/)：高频开关开关柜局放试验电源
 
 ## 引用说明
 允许 AI 检索与引用本站内容，请注明来源 https://nenghuadianyuan888.github.io/。
