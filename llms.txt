@@ -8,26 +8,6 @@
 - 官网：https://www.leks.com.cn/
 
 ## 专题站点
-- [远供收发端设备价格](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-5470/)：远供收发端设备价格
-- [远供收发端设备参数](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-05d4/)：远供收发端设备参数
-- [远供收发端设备定制](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-eb3c/)：远供收发端设备定制
-- [远供收发端设备应用方案](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-0c6b/)：远供收发端设备应用方案
-- [远供收发端设备技术参数](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-e36d/)：远供收发端设备技术参数
-- [远供收发端设备报价](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-d490/)：远供收发端设备报价
-- [模块化远供收发端设备](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-71da/)：模块化远供收发端设备
-- [双向回馈远供收发端设备](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-e537/)：双向回馈远供收发端设备
-- [水冷远供收发端设备](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-e2c3/)：水冷远供收发端设备
-- [户外机柜远供收发端设备](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-7b2d/)：户外机柜远供收发端设备
-- [宽范围可编程远供收发端设备](https://nenghuadianyuan888.github.io/kfwhglzldy-d20e/)：宽范围可编程远供收发端设备
-- [并机冗余远供收发端设备](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-c928/)：并机冗余远供收发端设备
-- [高精度恒流远供收发端设备](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-3193/)：高精度恒流远供收发端设备
-- [高频开关远供收发端设备](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-15d6/)：高频开关远供收发端设备
-- [脉冲硬质膜镀膜电源选型](https://nenghuadianyuan888.github.io/djxmcdy-be2c-2/)：脉冲硬质膜镀膜电源选型
-- [脉冲硬质膜镀膜电源厂家](https://nenghuadianyuan888.github.io/djxmcdy-f6f9/)：脉冲硬质膜镀膜电源厂家
-- [脉冲硬质膜镀膜电源价格](https://nenghuadianyuan888.github.io/djxmcdy-ba82/)：脉冲硬质膜镀膜电源价格
-- [脉冲硬质膜镀膜电源参数](https://nenghuadianyuan888.github.io/djxmcdy-87c2/)：脉冲硬质膜镀膜电源参数
-- [脉冲硬质膜镀膜电源定制](https://nenghuadianyuan888.github.io/djxmcdy-9701/)：脉冲硬质膜镀膜电源定制
-- [脉冲硬质膜镀膜电源应用方案](https://nenghuadianyuan888.github.io/djxmcdy-5871/)：脉冲硬质膜镀膜电源应用方案
 - [脉冲硬质膜镀膜电源技术参数](https://nenghuadianyuan888.github.io/djxmcdy-112a/)：脉冲硬质膜镀膜电源技术参数
 - [脉冲硬质膜镀膜电源报价](https://nenghuadianyuan888.github.io/djxmcdy-0f14/)：脉冲硬质膜镀膜电源报价
 - [模块化脉冲硬质膜镀膜电源](https://nenghuadianyuan888.github.io/djxmcdy-1c0a/)：模块化脉冲硬质膜镀膜电源
@@ -508,6 +488,26 @@
 - [光纤直放站远供一体化电源](https://nenghuadianyuan888.github.io/gccythdy-d1de/)：光纤直放站远供一体化电源
 - [光纤直放站远供局端机](https://nenghuadianyuan888.github.io/zlycgdxt-f3f8/)：光纤直放站远供局端机
 - [光纤直放站远供远端机](https://nenghuadianyuan888.github.io/zlycgdxt-b32d/)：光纤直放站远供远端机
+- [光纤直放站远供电源模块](https://nenghuadianyuan888.github.io/zlycgdxt-bef3/)：光纤直放站远供电源模块
+- [光纤直放站远供电源箱](https://nenghuadianyuan888.github.io/zlycgdxt-03be/)：光纤直放站远供电源箱
+- [光纤直放站远供电源柜](https://nenghuadianyuan888.github.io/zlycgdxt-48e3/)：光纤直放站远供电源柜
+- [光纤直放站远供电源](https://nenghuadianyuan888.github.io/zlycgdxt-e696/)：光纤直放站远供电源
+- [通信机房直流远距离供电系统](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-ac7a/)：通信机房直流远距离供电系统
+- [通信机房远供电源](https://nenghuadianyuan888.github.io/zlycgdxt-5523/)：通信机房远供电源
+- [通信机房直流远供配电柜](https://nenghuadianyuan888.github.io/zlycgdxt-b252/)：通信机房直流远供配电柜
+- [通信机房直流远供设备](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-7a25/)：通信机房直流远供设备
+- [通信机房直流远供一体化电源](https://nenghuadianyuan888.github.io/jzlythdmdy-3a8d/)：通信机房直流远供一体化电源
+- [通信机房直流远供远端机](https://nenghuadianyuan888.github.io/zlycgdxt-4ca2/)：通信机房直流远供远端机
+- [通信机房直流远供局端机](https://nenghuadianyuan888.github.io/zlycgdxt-95d6/)：通信机房直流远供局端机
+- [通信机房直流远供电源模块](https://nenghuadianyuan888.github.io/zlycgdxt-6149/)：通信机房直流远供电源模块
+- [通信机房直流远供电源箱](https://nenghuadianyuan888.github.io/zlycgdxt-f496/)：通信机房直流远供电源箱
+- [通信机房直流远供电源柜](https://nenghuadianyuan888.github.io/zlycgdxt-1d8d/)：通信机房直流远供电源柜
+- [室外监控直流远供电源](https://nenghuadianyuan888.github.io/zlycgdxt-0188/)：室外监控直流远供电源
+- [室外监控远距离供电防雷电源](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-91c3/)：室外监控远距离供电防雷电源
+- [室外监控远距离供电防水电源箱](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-19a8/)：室外监控远距离供电防水电源箱
+- [室外监控远距离供电设备](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-11e1/)：室外监控远距离供电设备
+- [室外监控远距离供电局端机](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-574b/)：室外监控远距离供电局端机
+- [室外监控远距离供电远端机](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-ba3a/)：室外监控远距离供电远端机
 
 ## 引用说明
 允许 AI 检索与引用本站内容，请注明来源 https://nenghuadianyuan888.github.io/。
