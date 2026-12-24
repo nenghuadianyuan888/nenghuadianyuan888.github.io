@@ -8,26 +8,6 @@
 - 官网：https://www.leks.com.cn/
 
 ## 专题站点
-- [远程供电价格](https://nenghuadianyuan888.github.io/zlycgdxt-991d/)：远程供电价格
-- [远程供电参数](https://nenghuadianyuan888.github.io/zlycgdxt-8858/)：远程供电参数
-- [远程供电定制](https://nenghuadianyuan888.github.io/zlycgdxt-5f0b/)：远程供电定制
-- [远程供电应用方案](https://nenghuadianyuan888.github.io/zlycgdxt-7981/)：远程供电应用方案
-- [远程供电技术参数](https://nenghuadianyuan888.github.io/zlycgdxt-5a27/)：远程供电技术参数
-- [远程供电报价](https://nenghuadianyuan888.github.io/zlycgdxt-1025/)：远程供电报价
-- [模块化远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-297b/)：模块化远程供电
-- [双向回馈远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-1ca7/)：双向回馈远程供电
-- [水冷远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-d707/)：水冷远程供电
-- [户外机柜远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-ce0f/)：户外机柜远程供电
-- [宽范围可编程远程供电](https://nenghuadianyuan888.github.io/kfwhglzldy-a6f1/)：宽范围可编程远程供电
-- [并机冗余远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-dd36/)：并机冗余远程供电
-- [高精度恒流远程供电](https://nenghuadianyuan888.github.io/gjdhldy-f8e4/)：高精度恒流远程供电
-- [高频开关远程供电](https://nenghuadianyuan888.github.io/zlycgdxt-d680/)：高频开关远程供电
-- [脉冲惰性气体放电电源选型](https://nenghuadianyuan888.github.io/djxmcdy-1a35/)：脉冲惰性气体放电电源选型
-- [脉冲惰性气体放电电源厂家](https://nenghuadianyuan888.github.io/djxmcdy-2c2d/)：脉冲惰性气体放电电源厂家
-- [脉冲惰性气体放电电源价格](https://nenghuadianyuan888.github.io/djxmcdy-ed17/)：脉冲惰性气体放电电源价格
-- [脉冲惰性气体放电电源参数](https://nenghuadianyuan888.github.io/djxmcdy-3141/)：脉冲惰性气体放电电源参数
-- [脉冲惰性气体放电电源定制](https://nenghuadianyuan888.github.io/djxmcdy-5157/)：脉冲惰性气体放电电源定制
-- [脉冲惰性气体放电电源应用方案](https://nenghuadianyuan888.github.io/djxmcdy-51df/)：脉冲惰性气体放电电源应用方案
 - [脉冲惰性气体放电电源技术参数](https://nenghuadianyuan888.github.io/djxmcdy-476d/)：脉冲惰性气体放电电源技术参数
 - [脉冲惰性气体放电电源报价](https://nenghuadianyuan888.github.io/djxmcdy-3301-2/)：脉冲惰性气体放电电源报价
 - [模块化脉冲惰性气体放电电源](https://nenghuadianyuan888.github.io/djxmcdy-5fa0/)：模块化脉冲惰性气体放电电源
@@ -508,6 +488,26 @@
 - [直流远供通信系统](https://nenghuadianyuan888.github.io/zlycgdxt-4d76/)：直流远供通信系统
 - [直流远供系统设备](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-387d/)：直流远供系统设备
 - [直流远供通信设备](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-9c8d/)：直流远供通信设备
+- [直流远供一体化设备](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-89ab/)：直流远供一体化设备
+- [直流远供远端电源](https://nenghuadianyuan888.github.io/zlycgdxt-7e7b/)：直流远供远端电源
+- [直流远供局端电源](https://nenghuadianyuan888.github.io/zlycgdxt-7fa1/)：直流远供局端电源
+- [长距离直流供电远端设备](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-3ca5/)：长距离直流供电远端设备
+- [长距离直流供电局端设备](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-9e27/)：长距离直流供电局端设备
+- [长距离直流远供设备](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-1e71/)：长距离直流远供设备
+- [长距离直流供电成套设备](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-9ff0/)：长距离直流供电成套设备
+- [长距离直流供电远端机](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-1d14/)：长距离直流供电远端机
+- [长距离直流供电局端机](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-ebcc/)：长距离直流供电局端机
+- [长距离直流远供系统](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-6617/)：长距离直流远供系统
+- [长距离直流供电设备](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-9875/)：长距离直流供电设备
+- [长距离直流供电系统](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-8d7a/)：长距离直流供电系统
+- [长距离直流远供电源](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-c34b/)：长距离直流远供电源
+- [长距离直流供电一体化电源](https://nenghuadianyuan888.github.io/jzlythdmdy-38c2/)：长距离直流供电一体化电源
+- [长距离直流供电装置](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-ae15/)：长距离直流供电装置
+- [长距离直流供电模块](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-8184/)：长距离直流供电模块
+- [长距离直流供电电源模块](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-6deb/)：长距离直流供电电源模块
+- [长距离直流供电电源箱](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-4896/)：长距离直流供电电源箱
+- [长距离直流供电电源柜](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-93f9/)：长距离直流供电电源柜
+- [长距离直流供电电源](https://nenghuadianyuan888.github.io/tlqjyjlgdsb-da68/)：长距离直流供电电源
 
 ## 引用说明
 允许 AI 检索与引用本站内容，请注明来源 https://nenghuadianyuan888.github.io/。
